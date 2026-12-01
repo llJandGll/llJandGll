@@ -1,0 +1,140 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090B"/>
+      <stop offset="52%" stop-color="#0F1021"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+
+    <radialGradient id="orbIndigo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.45"/>
+      <stop offset="60%" stop-color="#4F46E5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orbCyan" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.32"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accentLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="65%" stop-color="#22D3EE" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="720" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="70%" stop-color="#E4E4E7"/>
+      <stop offset="100%" stop-color="#A5B4FC"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip">
+      <rect width="1200" height="300" rx="20"/>
+    </clipPath>
+
+    <style>
+      .orb1 { animation: driftA 9s ease-in-out infinite alternate; transform-origin: center; }
+      .orb2 { animation: driftB 11s ease-in-out infinite alternate; transform-origin: center; }
+      .pulse { animation: nodePulse 3.2s ease-in-out infinite; }
+      .pulseDelay { animation: nodePulse 3.2s ease-in-out 1.6s infinite; }
+      .beam { animation: beamSlide 5.5s ease-in-out infinite alternate; }
+      .titleText {
+        font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-weight: 800;
+        letter-spacing: -0.02em;
+      }
+      .subText {
+        font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-weight: 500;
+      }
+      .pillText {
+        font-family: 'Plus Jakarta Sans', 'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+      }
+      @keyframes driftA {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(45px, -22px) scale(1.08); }
+      }
+      @keyframes driftB {
+        0% { transform: translate(0px, 0px) scale(1); }
+        100% { transform: translate(-40px, 24px) scale(1.1); }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
+      }
+      @keyframes beamSlide {
+        0% { transform: translateX(-60px); opacity: 0.6; }
+        100% { transform: translateX(60px); opacity: 1; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Dark Canvas -->
+    <rect width="1200" height="300" fill="url(#bgGrad)"/>
+
+    <!-- Architectural Grid -->
+    <rect width="1200" height="300" fill="url(#grid)"/>
+
+    <!-- Animated Ambient Glow Orbs -->
+    <circle class="orb1" cx="240" cy="70" r="240" fill="url(#orbIndigo)"/>
+    <circle class="orb2" cx="980" cy="230" r="250" fill="url(#orbCyan)"/>
+
+    <!-- Right-side Clean Architecture / Automation Node Graphic -->
+    <g opacity="0.85">
+      <circle cx="1010" cy="150" r="88" stroke="#6366F1" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 6"/>
+      <circle cx="1010" cy="150" r="56" stroke="#22D3EE" stroke-opacity="0.25" stroke-width="1.2"/>
+      <line x1="935" y1="110" x2="1010" y2="150" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="1010" y1="150" x2="1085" y2="108" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="1010" y1="150" x2="1072" y2="208" stroke="#6366F1" stroke-opacity="0.45" stroke-width="1.5"/>
+      <line x1="1010" y1="150" x2="942" y2="202" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.5"/>
+
+      <circle class="pulse" cx="1010" cy="150" r="9" fill="#6366F1"/>
+      <circle cx="1010" cy="150" r="4" fill="#FFFFFF"/>
+      <circle class="pulseDelay" cx="935" cy="110" r="6" fill="#818CF8"/>
+      <circle class="pulse" cx="1085" cy="108" r="6" fill="#22D3EE"/>
+      <circle class="pulseDelay" cx="1072" cy="208" r="6" fill="#818CF8"/>
+      <circle class="pulse" cx="942" cy="202" r="6" fill="#22D3EE"/>
+    </g>
+
+    <!-- Status Pill -->
+    <g transform="translate(72, 62)">
+      <rect width="320" height="30" rx="15" fill="#6366F1" fill-opacity="0.14" stroke="#818CF8" stroke-opacity="0.4" stroke-width="1"/>
+      <circle class="pulse" cx="18" cy="15" r="4" fill="#22D3EE"/>
+      <text x="32" y="19.5" fill="#C7D2FE" font-size="11.5" class="pillText">SYSTEMS ENGINEER · FULL-STACK</text>
+    </g>
+
+    <!-- Main Name -->
+    <text x="72" y="148" fill="url(#titleGrad)" font-size="44" class="titleText">Jesús Gabriel Zeballos Baldiviezo</text>
+
+    <!-- Subtitle -->
+    <text x="72" y="188" fill="#A1A1AA" font-size="19" class="subText">Building production SaaS, real-time web systems &amp; n8n automations</text>
+
+    <!-- Location & Focus Chips -->
+    <g transform="translate(72, 218)">
+      <rect width="146" height="30" rx="8" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+      <text x="16" y="19.5" fill="#E4E4E7" font-size="12.5" class="subText">Tarija, Bolivia</text>
+
+      <rect x="158" width="182" height="30" rx="8" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+      <text x="174" y="19.5" fill="#A5B4FC" font-size="12.5" class="subText">Clean Architecture</text>
+
+      <rect x="352" width="194" height="30" rx="8" fill="#18181B" stroke="#27272A" stroke-width="1"/>
+      <text x="368" y="19.5" fill="#67E8F9" font-size="12.5" class="subText">TypeScript · NestJS</text>
+    </g>
+
+    <!-- Animated Bottom Accent Beam -->
+    <rect class="beam" x="150" y="296" width="900" height="4" fill="url(#accentLine)"/>
+  </g>
+
+  <!-- Subtle Outer Border -->
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="19.5" stroke="#27272A" stroke-opacity="0.9"/>
+</svg>
