@@ -1,57 +1,116 @@
 <div align="center">
 
-# Jesús Zeballos
+<!-- Animated Typing Header -->
+<a href="https://github.com/llJandGll">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3200&pause=1000&color=6366F1&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=95&lines=Jes%C3%BAs+Gabriel+Zeballos+Baldiviezo;Systems+Engineer+%C2%B7+Full-Stack+Web+Developer;TypeScript+%C2%B7+React+19+%C2%B7+NestJS+%C2%B7+PostgreSQL+%C2%B7+n8n" alt="Typing SVG" />
+</a>
 
-### Ingeniero de Software recién graduado · Desarrollo web y backend
+<br />
 
-Construyo aplicaciones y APIs con foco en código mantenible, buenas prácticas y soluciones útiles. Me interesa especialmente el desarrollo backend, la arquitectura de software y el ecosistema TypeScript.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectemos-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-zeballos-3b7484288)
-[![Email](https://img.shields.io/badge/Email-Escríbeme-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:IIJandGII@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-llJandGll-181717?style=flat&logo=github&logoColor=white)](https://github.com/llJandGll)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-zeballos-3b7484288/)
+[![Email](https://img.shields.io/badge/Email-IIJandGII%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:IIJandGII@gmail.com)
+[![Location](https://img.shields.io/badge/Tarija%2C%20Bolivia-Remote%20%2F%20On--site-18181B?style=for-the-badge&logo=googlemaps&logoColor=white)](https://github.com/llJandGll)
 
 </div>
 
 ---
 
-## Sobre mí
+### About Me
 
-Soy **Jesús Zeballos**, ingeniero de software recién graduado y desarrollador con interés en crear productos web de principio a fin. He trabajado con tecnologías frontend y backend, y actualmente profundizo en el diseño de APIs, la arquitectura modular y la construcción de servicios escalables.
+I am a **Systems Engineer** graduated from **Universidad Privada Domingo Savio (UPDS)**, focused on building production web applications with **TypeScript, React, NestJS, and PostgreSQL**. I combine **Clean Architecture** with **n8n workflow automation** to turn complex day-to-day business operations into fast, reliable, and maintainable software.
 
-- 📍 Bolivia
-- 💼 Abierto a oportunidades profesionales y colaboraciones
-- ✉️ [IIJandGII@gmail.com](mailto:IIJandGII@gmail.com)
-- 🔗 [LinkedIn](https://www.linkedin.com/in/jesus-zeballos-3b7484288)
+- **Current Focus:** Operating and scaling my own production SaaS (**MultiServices360**) while building real-time commercial systems and automated API integrations.
+- **Languages:** Spanish (Native) · English (Upper-Intermediate — *Certified Advanced Level, ULI - UAJMS*).
+- **Open to:** Full-Stack TypeScript / Node.js / React roles and process automation projects.
 
-## Proyectos destacados
+---
 
-### [NOC — Network Operation System](https://github.com/llJandGll/09-NOC-network-operation-system)
-Sistema de monitoreo de disponibilidad de servicios y URLs externas. Organizado con **Clean Architecture** y principios de **Domain-Driven Design**, incluye verificaciones programadas y manejo centralizado de errores de red.
+### Featured Production & Engineering Projects
 
-`TypeScript` · `Node.js` · `Clean Architecture` · `DDD`
+#### 1. [MultiServices360 — Commercial SaaS & Live Bank Reconciliation](https://github.com/MultiServices360/Multiservices360_software)
+> **Own Business in Production** · Full-Stack Monorepo (`2025 – Present`)
 
-### [Apidex — API con NestJS](https://github.com/llJandGll/10-NestJs-Apidex)
-API desarrollada con **NestJS**, **TypeScript** y **MongoDB**. El proyecto incluye configuración de base de datos y carga de datos iniciales para trabajar con información de Pokémon.
+End-to-end SaaS platform built and operated daily to manage digital product sales, multi-slot shared licenses, master Gmail catalogs, and real-time monthly cash/bank reconciliation.
 
-`NestJS` · `TypeScript` · `MongoDB` · `Docker`
+- **Architecture:** Decoupled **Clean Architecture** (`domain`, `application`, `infrastructure`, `interface`) inside a **Turborepo** monorepo with shared **Zod** contracts (`@ms360/shared`).
+- **Engineering Highlights:** Serializable **Prisma** transactions for atomic multi-slot license migrations, automated daily renewal scheduler (`@nestjs/schedule`), COGS & projected bank balance calculation, and RBAC (`ADMIN` / `OPERATOR`) with HTTP-only JWT cookies.
+- **Stack:** `React 19` · `TypeScript` · `Tailwind CSS` · `TanStack Query` · `Zustand` · `Recharts` · `NestJS 11` · `Prisma ORM 7` · `PostgreSQL` · `Turborepo` · `GitHub Actions`
 
-### [Serverless Railway Backend](https://github.com/llJandGll/07-Serverless-Railway-Backend)
-Proyecto backend con **TypeScript**, enfocado en explorar un enfoque serverless y su despliegue en Railway. Consulta el repositorio para ver su implementación y configuración.
+<br />
 
-`TypeScript` · `Backend` · `Serverless`
+#### 2. Embutidos Coquito — Full-Stack POS & Real-Time Operations ([Backend](https://github.com/UniversityDegreeProject/Coquito-Backend) · [Frontend](https://github.com/UniversityDegreeProject/Coquitos-Dashboard))
+> **University Degree Project** · Real-Time Point of Sale & Inventory Platform
 
-## Tecnologías
+Full-stack POS and administrative dashboard designed to digitize counter sales, perishable batch inventory, shift cash-register audits, and multi-terminal synchronization.
 
-**Frontend:** React, Angular, Next.js, JavaScript, TypeScript, HTML, CSS, Tailwind CSS  
-**Backend:** Node.js, Express, NestJS, GraphQL  
-**Datos y herramientas:** PostgreSQL, MongoDB, MySQL, Firebase, Supabase, Docker, AWS, Git
+- **Architecture:** Clean-layered REST API & WebSocket server (**Express 5** + **Socket.IO**) paired with a feature-modular **React 19** frontend with debounced cache invalidation.
+- **Engineering Highlights:** Variable-weight & batch-tracked inventory (`ProductBatch` / `StockMovement`), atomic QR checkout with **Libélula** payment gateway (`QrCheckoutSession` idempotency to prevent overselling), shift cash-register reconciliation, and PDF/Excel report exports.
+- **Stack:** `React 19` · `TypeScript` · `Tailwind CSS` · `TanStack Query` · `Zustand` · `React Hook Form` · `Zod` · `Node.js` · `Express 5` · `PostgreSQL 17` · `Prisma ORM` · `Socket.IO` · `JWT` · `Resend` · `Docker`
 
-## En qué estoy enfocado
+<br />
 
-Seguir creciendo como ingeniero de software, fortalecer mis habilidades de backend y arquitectura, y colaborar en equipos que construyan productos de calidad.
+#### 3. Automated Workflows & API Integrations (`n8n`)
+> **Process Automation** · Unattended Operations
+
+Workflows orchestrating webhooks, corporate email, and spreadsheets with **OAuth 2.0** over **Google Workspace APIs**, structured error handling, and full operational traceability.
+
+- **Stack:** `n8n` · `Google Workspace APIs` · `OAuth 2.0` · `HTTP / Webhooks`
+
+<details>
+<summary><strong>More Engineering & Architecture Labs</strong></summary>
+
+- **[NOC — Network Operation System](https://github.com/llJandGll/09-NOC-network-operation-system):** Service availability monitor built with `TypeScript`, `Node.js`, Clean Architecture, and DDD principles.
+- **[Apidex](https://github.com/llJandGll/10-NestJs-Apidex):** REST API built with `NestJS`, `TypeScript`, `MongoDB`, and `Docker`.
+- **[Serverless Railway Backend](https://github.com/llJandGll/07-Serverless-Railway-Backend):** Serverless `TypeScript` backend exploration deployed on Railway.
+
+</details>
+
+---
+
+### Tech Stack
+
+<table>
+  <tr>
+    <td valign="top" width="33%">
+      <strong>Frontend</strong><br /><br />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square&logo=react&logoColor=white" alt="Zustand" />
+      <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+      <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+      <img src="https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=chartdotjs&logoColor=white" alt="Recharts" />
+    </td>
+    <td valign="top" width="33%">
+      <strong>Backend & Databases</strong><br /><br />
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+      <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" />
+      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" />
+      <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/Prisma_ORM-2D3748?style=flat-square&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.IO" />
+      <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+      <img src="https://img.shields.io/badge/Clean_Architecture-6366F1?style=flat-square&logo=buffer&logoColor=white" alt="Clean Architecture" />
+    </td>
+    <td valign="top" width="34%">
+      <strong>Tools & Automation</strong><br /><br />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/Turborepo-EF4444?style=flat-square&logo=turborepo&logoColor=white" alt="Turborepo" />
+      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
+      <img src="https://img.shields.io/badge/Resend-000000?style=flat-square&logo=resend&logoColor=white" alt="Resend" />
+      <img src="https://img.shields.io/badge/OAuth_2.0-3B82F6?style=flat-square&logo=auth0&logoColor=white" alt="OAuth 2.0" />
+      <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Workspace APIs" />
+      <img src="https://img.shields.io/badge/HTTP_%2F_Webhooks-18181B?style=flat-square&logo=fastapi&logoColor=white" alt="HTTP Webhooks" />
+      <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+    </td>
+  </tr>
+</table>
+
+---
+
+### GitHub Activity
 
 <div align="center">
-
-_Gracias por visitar mi perfil. ¡Conectemos!_
-
+  <img src="https://github-readme-streak-stats.demolab.com/?user=llJandGll&theme=transparent&hide_border=true&ring=6366F1&fire=6366F1&currStreakLabel=6366F1&sideLabels=71717A&dates=71717A&currStreakNum=A1A1AA&sideNums=A1A1AA" alt="GitHub Streak" />
 </div>
