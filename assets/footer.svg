@@ -1,0 +1,23 @@
+<svg width="1200" height="90" viewBox="0 0 1200 90" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#6366F1" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="waveSoft" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0.25"/>
+    </linearGradient>
+    <style>
+      .wave1 { animation: waveFloat 6s ease-in-out infinite alternate; }
+      .wave2 { animation: waveFloat 8s ease-in-out infinite alternate-reverse; }
+      @keyframes waveFloat {
+        0% { transform: translateY(0px); }
+        100% { transform: translateY(6px); }
+      }
+    </style>
+  </defs>
+  <path class="wave2" d="M0,44 C260,10 440,78 720,42 C960,12 1080,62 1200,34 L1200,90 L0,90 Z" fill="url(#waveSoft)"/>
+  <path class="wave1" d="M0,56 C240,26 480,82 780,48 C980,26 1100,66 1200,48 L1200,90 L0,90 Z" fill="url(#waveGrad)"/>
+</svg>
